@@ -1,0 +1,57 @@
+[
+  {
+    "model": "person.contact",
+    "pk": 1,
+    "fields": {
+      "person": 1,
+      "email": "john@example.com",
+      "mobile": "+919876543210",
+      "phone": "080123456",
+      "is_primary": true
+    }
+  },
+  {
+    "model": "person.contact",
+    "pk": 2,
+    "fields": {
+      "person": 2,
+      "email": "jane@example.com",
+      "mobile": "+11234567890",
+      "phone": null,
+      "is_primary": true
+    }
+  },
+  {
+    "model": "person.contact",
+    "pk": 3,
+    "fields": {
+      "person": 3,
+      "email": "raj@example.com",
+      "mobile": "+919999999999",
+      "phone": "079111111",
+      "is_primary": true
+    }
+  },
+  {
+    "model": "person.contact",
+    "pk": 4,
+    "fields": {
+      "person": 4,
+      "email": "maria@example.com",
+      "mobile": "+34912345678",
+      "phone": null,
+      "is_primary": true
+    }
+  },
+  {
+    "model": "person.contact",
+    "pk": 5,
+    "fields": {
+      "person": 5,
+      "email": "david@example.com",
+      "mobile": "+14165551234",
+      "phone": null,
+      "is_primary": true
+    }
+  }
+]

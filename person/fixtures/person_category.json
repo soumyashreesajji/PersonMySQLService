@@ -1,0 +1,62 @@
+[
+  {
+    "model": "person.PersonCategory",
+    "pk": 1,
+    "fields": {
+      "person": 1,
+      "category_type": "STUDENT",
+      "category_details": "Computer Science",
+      "start_date": "2022-06-01",
+      "end_date": null,
+      "is_primary": true
+    }
+  },
+  {
+    "model": "person.PersonCategory",
+    "pk": 2,
+    "fields": {
+      "person": 2,
+      "category_type": "FACULTY",
+      "category_details": "Professor",
+      "start_date": "2020-01-01",
+      "end_date": null,
+      "is_primary": true
+    }
+  },
+  {
+    "model": "person.PersonCategory",
+    "pk": 3,
+    "fields": {
+      "person": 3,
+      "category_type": "STAFF",
+      "category_details": "Administrator",
+      "start_date": "2021-01-01",
+      "end_date": null,
+      "is_primary": true
+    }
+  },
+  {
+    "model": "person.PersonCategory",
+    "pk": 4,
+    "fields": {
+      "person": 4,
+      "category_type": "FACULTY",
+      "category_details": "Researcher",
+      "start_date": "2019-01-01",
+      "end_date": null,
+      "is_primary": true
+    }
+  },
+  {
+    "model": "person.PersonCategory",
+    "pk": 5,
+    "fields": {
+      "person": 5,
+      "category_type": "ALUMNI",
+      "category_details": "Graduate",
+      "start_date": "2016-01-01",
+      "end_date": "2020-01-01",
+      "is_primary": true
+    }
+  }
+]

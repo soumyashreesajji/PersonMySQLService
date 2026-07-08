@@ -1,0 +1,62 @@
+[
+  {
+    "model": "person.IdentificationDocument",
+    "pk": 1,
+    "fields": {
+      "person": 1,
+      "doc_type": "AADHAR",
+      "doc_number": "123456789012",
+      "issue_date": "2020-01-01",
+      "expiry_date": null,
+      "issuing_authority": "UIDAI"
+    }
+  },
+  {
+    "model": "person.IdentificationDocument",
+    "pk": 2,
+    "fields": {
+      "person": 2,
+      "doc_type": "PASSPORT",
+      "doc_number": "US123456",
+      "issue_date": "2021-05-01",
+      "expiry_date": "2031-05-01",
+      "issuing_authority": "US Government"
+    }
+  },
+  {
+    "model": "person.IdentificationDocument",
+    "pk": 3,
+    "fields": {
+      "person": 3,
+      "doc_type": "PAN",
+      "doc_number": "ABCDE1234F",
+      "issue_date": "2019-03-01",
+      "expiry_date": null,
+      "issuing_authority": "Income Tax India"
+    }
+  },
+  {
+    "model": "person.IdentificationDocument",
+    "pk": 4,
+    "fields": {
+      "person": 4,
+      "doc_type": "PASSPORT",
+      "doc_number": "SP987654",
+      "issue_date": "2022-01-01",
+      "expiry_date": "2032-01-01",
+      "issuing_authority": "Spain Government"
+    }
+  },
+  {
+    "model": "person.IdentificationDocument",
+    "pk": 5,
+    "fields": {
+      "person": 5,
+      "doc_type": "DRIVING_LICENSE",
+      "doc_number": "DL456789",
+      "issue_date": "2018-06-15",
+      "expiry_date": "2028-06-15",
+      "issuing_authority": "Ontario Transport"
+    }
+  }
+]

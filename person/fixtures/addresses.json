@@ -1,0 +1,77 @@
+[
+  {
+    "model": "person.Addresses",
+    "pk": 1,
+    "fields": {
+      "person": 1,
+      "addresses_type": "HOME",
+      "line1": "123 MG Road",
+      "line2": "Near Metro",
+      "city": "Bangalore",
+      "state": "Karnataka",
+      "postal_code": "560001",
+      "country": "India",
+      "is_primary": true
+    }
+  },
+  {
+    "model": "person.Addresses",
+    "pk": 2,
+    "fields": {
+      "person": 2,
+      "addresses_type": "PERMANENT",
+      "line1": "45 Main Street",
+      "line2": "",
+      "city": "New York",
+      "state": "NY",
+      "postal_code": "10001",
+      "country": "USA",
+      "is_primary": true
+    }
+  },
+  {
+    "model": "person.Addresses",
+    "pk": 3,
+    "fields": {
+      "person": 3,
+      "addresses_type": "HOME",
+      "line1": "22 Residency Road",
+      "line2": "",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "postal_code": "380001",
+      "country": "India",
+      "is_primary": true
+    }
+  },
+  {
+    "model": "person.Addresses",
+    "pk": 4,
+    "fields": {
+      "person": 4,
+      "addresses_type": "OFFICE",
+      "line1": "88 Central Avenue",
+      "line2": "Suite 301",
+      "city": "Madrid",
+      "state": "Madrid",
+      "postal_code": "28001",
+      "country": "Spain",
+      "is_primary": true
+    }
+  },
+  {
+    "model": "person.Addresses",
+    "pk": 5,
+    "fields": {
+      "person": 5,
+      "addresses_type": "TEMPORARY",
+      "line1": "77 Queen Street",
+      "line2": "",
+      "city": "Toronto",
+      "state": "Ontario",
+      "postal_code": "M5H2N2",
+      "country": "Canada",
+      "is_primary": true
+    }
+  }
+]

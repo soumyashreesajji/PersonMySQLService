@@ -1,0 +1,47 @@
+[
+  {
+    "model": "person.SocialProfile",
+    "pk": 1,
+    "fields": {
+      "person": 1,
+      "platform": "LinkedIn",
+      "profile_url": "https://linkedin.com/in/john"
+    }
+  },
+  {
+    "model": "person.SocialProfile",
+    "pk": 2,
+    "fields": {
+      "person": 2,
+      "platform": "GitHub",
+      "profile_url": "https://github.com/jane"
+    }
+  },
+  {
+    "model": "person.SocialProfile",
+    "pk": 3,
+    "fields": {
+      "person": 3,
+      "platform": "Twitter",
+      "profile_url": "https://twitter.com/raj"
+    }
+  },
+  {
+    "model": "person.SocialProfile",
+    "pk": 4,
+    "fields": {
+      "person": 4,
+      "platform": "LinkedIn",
+      "profile_url": "https://linkedin.com/in/maria"
+    }
+  },
+  {
+    "model": "person.SocialProfile",
+    "pk": 5,
+    "fields": {
+      "person": 5,
+      "platform": "GitHub",
+      "profile_url": "https://github.com/david"
+    }
+  }
+]

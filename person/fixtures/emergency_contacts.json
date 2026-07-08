@@ -1,0 +1,62 @@
+[
+  {
+    "model": "person.EmergencyContact",
+    "pk": 1,
+    "fields": {
+      "person": 1,
+      "name": "Robert Doe",
+      "relationship": "Father",
+      "mobile": "+919111111111",
+      "phone": null,
+      "is_primary": true
+    }
+  },
+  {
+    "model": "person.EmergencyContact",
+    "pk": 2,
+    "fields": {
+      "person": 2,
+      "name": "Mary Smith",
+      "relationship": "Mother",
+      "mobile": "+11222222222",
+      "phone": null,
+      "is_primary": true
+    }
+  },
+  {
+    "model": "person.EmergencyContact",
+    "pk": 3,
+    "fields": {
+      "person": 3,
+      "name": "Ramesh Patel",
+      "relationship": "Brother",
+      "mobile": "+919333333333",
+      "phone": null,
+      "is_primary": true
+    }
+  },
+  {
+    "model": "person.EmergencyContact",
+    "pk": 4,
+    "fields": {
+      "person": 4,
+      "name": "Carlos Garcia",
+      "relationship": "Husband",
+      "mobile": "+34944444444",
+      "phone": null,
+      "is_primary": true
+    }
+  },
+  {
+    "model": "person.EmergencyContact",
+    "pk": 5,
+    "fields": {
+      "person": 5,
+      "name": "Emma Wilson",
+      "relationship": "Wife",
+      "mobile": "+14165555555",
+      "phone": null,
+      "is_primary": true
+    }
+  }
+]

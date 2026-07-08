@@ -1,0 +1,57 @@
+[
+  {
+    "model": "person.Preference",
+    "pk": 1,
+    "fields": {
+      "person": 1,
+      "language": "English",
+      "timezone": "Asia/Kolkata",
+      "notification_email": true,
+      "notification_sms": false
+    }
+  },
+  {
+    "model": "person.Preference",
+    "pk": 2,
+    "fields": {
+      "person": 2,
+      "language": "English",
+      "timezone": "America/New_York",
+      "notification_email": true,
+      "notification_sms": true
+    }
+  },
+  {
+    "model": "person.Preference",
+    "pk": 3,
+    "fields": {
+      "person": 3,
+      "language": "Hindi",
+      "timezone": "Asia/Kolkata",
+      "notification_email": true,
+      "notification_sms": true
+    }
+  },
+  {
+    "model": "person.Preference",
+    "pk": 4,
+    "fields": {
+      "person": 4,
+      "language": "Spanish",
+      "timezone": "Europe/Madrid",
+      "notification_email": true,
+      "notification_sms": false
+    }
+  },
+  {
+    "model": "person.Preference",
+    "pk": 5,
+    "fields": {
+      "person": 5,
+      "language": "English",
+      "timezone": "America/Toronto",
+      "notification_email": false,
+      "notification_sms": true
+    }
+  }
+]
